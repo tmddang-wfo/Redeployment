@@ -1,0 +1,10 @@
+[package]
+name = "HiGHS_Staffs_Scheduling"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+highs = "2.0.0"
+calamine = "0.24"
+umya-spreadsheet = "1.0"
+rand = "0.8"
